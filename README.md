@@ -1,50 +1,257 @@
-# Welcome to your Expo app 👋
+# 🚗 OnTheWay Rider App
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A modern ride-sharing mobile application built with **React Native**, **Expo**, and **Expo Router**.
 
-## Get started
+OnTheWay is a community-driven ride marketplace where users can quickly find rides, negotiate with drivers, participate in shared rides, schedule trips, and browse a live ride lobby.
 
-1. Install dependencies
+> 🚧 Project Status: Phase 1 – Rider UI Foundation
 
-   ```bash
-   npm install
-   ```
+---
 
-2. Start the app
+# 📱 Features Completed
 
-   ```bash
-   npx expo start
-   ```
+## ✅ Project Setup
 
-In the output, you'll find options to open the app in a
+- Expo React Native project
+- Expo Router navigation
+- TypeScript configuration
+- Organized project architecture
+- GitHub repository connected
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+---
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## 🎨 Design System
 
-## Get a fresh project
+Created a reusable design system including:
 
-When you're ready, run:
+- Color palette
+- Typography
+- Spacing
+- Border radius
+- Centralized theme
 
-```bash
-npm run reset-project
+Location:
+
+```
+constants/
+theme/
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+---
 
-## Learn more
+## 🧩 Reusable UI Components
 
-To learn more about developing your project with Expo, look at the following resources:
+Built reusable UI components for consistency across the application.
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+Components:
 
-## Join the community
+- AppText
+- AppContainer
+- AppCard
+- PrimaryButton
+- SearchInput
+- SectionHeader
+- QuickActionCard
 
-Join our community of developers creating universal apps.
+Location:
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+```
+components/ui/
+```
+
+---
+
+# 🏠 Home Screen
+
+Implemented a modern Rider Home screen.
+
+Current features:
+
+- Greeting section
+- Find Available Rides button
+- Quick Actions
+- Live Ride Lobby card
+- Privacy information card
+- Navigation to booking flow
+
+Quick Actions:
+
+- Solo Ride
+- Shared Ride
+- Schedule Ride
+- Ride Lobby
+
+---
+
+# 📍 Location Search
+
+Implemented the destination search screen.
+
+Features:
+
+- Pickup location
+- Destination search
+- Current location option
+- Home shortcut
+- Work shortcut
+- Recent places
+- Search filtering
+- Continue button
+
+---
+
+# 🚗 Ride Type
+
+Implemented ride type selection.
+
+Ride options:
+
+- Solo Ride
+- Shared Ride
+
+The Ride Type screen is skipped automatically when the rider selects Solo Ride or Shared Ride directly from the Home screen Quick Actions.
+
+---
+
+# 🧭 Navigation Flow
+
+Current booking flow:
+
+```
+Home
+   │
+   ├── Find Available Rides
+   │         │
+   │         ▼
+   │   Location Search
+   │         │
+   │         ▼
+   │    Ride Type
+   │         │
+   │         ▼
+   │    Ride Timing
+   │
+   ├── Solo Ride
+   │         │
+   │         ▼
+   │   Location Search
+   │         │
+   │         ▼
+   │    Ride Timing
+   │
+   ├── Shared Ride
+   │         │
+   │         ▼
+   │   Location Search
+   │         │
+   │         ▼
+   │    Ride Timing
+   │
+   └── Ride Lobby
+```
+
+---
+
+# 📂 Project Structure
+
+```
+app/
+components/
+constants/
+hooks/
+services/
+store/
+theme/
+types/
+utils/
+assets/
+```
+
+---
+
+# 🛠 Tech Stack
+
+- React Native
+- Expo
+- Expo Router
+- TypeScript
+- React Navigation
+- Expo Vector Icons
+
+---
+
+# 🚀 Running the Project
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the Expo development server:
+
+```bash
+npx expo start
+```
+
+Run on Android:
+
+```bash
+npx expo run:android
+```
+
+Run on iOS:
+
+```bash
+npx expo run:ios
+```
+
+---
+
+# 📌 Current Status
+
+## Completed
+
+- Project setup
+- Theme system
+- UI components
+- Home screen
+- Location Search
+- Ride Type
+- Navigation flow
+- GitHub integration
+
+---
+
+# 🚧 Upcoming Features
+
+- Ride Timing
+- Driver Results
+- Ride Lobby
+- Driver Profile
+- Ride Negotiation
+- Anonymous Chat
+- Booking Confirmation
+- Live Tracking
+- Trip History
+- Payments
+- Notifications
+- User Profile
+
+---
+
+# 👥 Team
+
+Project: OnTheWay
+
+Team Members
+
+- Manish
+- Sindhu
+- Pushpa
+
+---
+
+# 📄 License
+
+This project is currently under active development and intended for educational and product development purposes.
